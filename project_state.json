@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Hangman game with space theme, word database, difficulty levels, hints, and scoring. Assignment submission — branding/attribution footer removed.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-remove-the-made-with-love-using-caffeine-ai-branding-text-footer-or-any-attribution-referencing-caffeine-ai-from-all-frontend-components-and-pages",
+      "title": "Remove the 'Made with love using caffeine.ai' branding text, footer, or any attribution referencing caffeine.ai from all frontend components and pages.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Remove 'made with love using caffeine.ai' branding/attribution from the app",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "2d",
+  "projectName": "Hangman",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

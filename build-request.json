@@ -1,0 +1,36 @@
+{
+  "kind": "build_request",
+  "title": "Remove Caffeine.ai branding/attribution footer",
+  "projectName": "Satellite Hangman",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Remove the 'Made with love using caffeine.ai' branding text, footer, or any attribution referencing caffeine.ai from all frontend components and pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "eliminate the made with love using caffeine.ai"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No mention of 'caffeine.ai', 'made with love', or any caffeine.ai attribution is visible anywhere in the app UI.",
+        "Removing the branding does not break the layout or introduce empty space artifacts."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not alter any game logic, scoring, or other UI components while removing the branding."
+  ],
+  "nonGoals": [
+    "Adding any replacement footer or attribution text.",
+    "Changing the visual theme or layout beyond removing the branding element."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove Caffeine.ai branding/attribution footer",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Remove all caffeine.ai branding and attribution from the frontend UI",
+      "acceptanceCriteria": [
+        "No mention of 'caffeine.ai', 'made with love', or any caffeine.ai attribution is visible anywhere in the app UI.",
+        "Removing the branding does not break the layout or introduce empty space artifacts."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/StartScreen.tsx",
+          "operation": "modify",
+          "description": "Remove any caffeine.ai footer, attribution text, or branding elements from the start screen component without altering game controls or navigation functionality."
+        },
+        {
+          "path": "frontend/src/pages/HangmanGame.tsx",
+          "operation": "modify",
+          "description": "Remove any caffeine.ai footer, attribution text, or branding elements from the game page component without affecting game logic, scoring, or UI functionality."
+        },
+        {
+          "path": "frontend/src/pages/LeaderboardScreen.tsx",
+          "operation": "modify",
+          "description": "Remove any caffeine.ai footer, attribution text, or branding elements from the leaderboard screen without altering score display or navigation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Remove any caffeine.ai footer, attribution text, or branding elements from the root app component without affecting screen navigation or background rendering."
+        }
+      ]
+    }
+  ]
+}

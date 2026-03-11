@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Root application component that manages top-level screen state (start, game, leaderboard), passing difficulty and timer settings between screens, and rendering StarfieldBackground behind all views.",
+  "frontend/src/pages/HangmanGame.tsx": "Complete Hangman game page managing all game state (word selection, guesses, wrong attempts, score, streak, timer), rendering the hangman figure, word display, letter board, hint button, educational panel, and leaderboard name prompt — with the caffeine.ai footer removed.",
+  "frontend/index.html": "HTML entry point with `class=\"dark\"` added to the `<html>` tag to permanently enable Tailwind's dark mode variant across the entire app.",
+  "frontend/src/index.css": "Global styles defining the space-themed OKLCH color system, custom utility classes, and keyframe animations — with the invalid `@apply dark` rule removed (dark mode is now applied via the HTML class attribute instead).",
+  "frontend/src/pages/StartScreen.tsx": "Start screen component with title, difficulty selector, timer toggle, and launch button — with the caffeine.ai footer removed."
+}
